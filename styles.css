@@ -92,6 +92,7 @@ a { color: var(--accent); }
 .features li strong { color: var(--text); }
 
 .beta-note { color: var(--text); font-weight: 600; }
+.fine-note { font-size: 0.9rem; margin-top: 0.8rem; }
 .app-icon img { width: 100%; border-radius: 24px; border: 1px solid var(--card-border); }
 .app-art img { width: 100%; border-radius: 14px; border: 1px solid var(--card-border); }
 
